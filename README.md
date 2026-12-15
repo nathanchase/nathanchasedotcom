@@ -9,7 +9,7 @@ Personal homepage for Nathan Chase — designer, developer, drummer, and dad bas
 - [Astro 7](https://astro.build)
 - [Tailwind CSS v4](https://tailwindcss.com)
 - Deployed on [Cloudflare Workers](https://workers.cloudflare.com)
-- Server-side API routes for Steam, Plex, Last.fm, and TMDB
+- Server-side API routes for Steam, Plex, and TMDB
 
 ## Sections
 
@@ -17,6 +17,6 @@ Personal homepage for Nathan Chase — designer, developer, drummer, and dad bas
 - **About** — Bio and background
 - **Work** — Current consulting, Flickchart, and notable clients
 - **Music** — The Pauses, Unsung Zeros, Brownie Points (with Bandcamp embeds and album art)
-- **Experiencing** — Recently watched (Plex/TMDB), recently played games (Steam), recently listened (Last.fm), Flickchart rankings/watchlist/reviews
+- **Experiencing** — Recently watched (Plex/TMDB), recently played games (Steam), Flickchart rankings/watchlist/reviews
 - **Activity** — Bluesky posts and GitHub contributions
 - **Links** — Social profiles
